@@ -1,0 +1,14 @@
+version: "3.8"
+
+services:
+  honeygain:
+    image: honeygain/honeygain:latest
+    container_name: honeygain
+    restart: unless-stopped
+    command: ["-tou-accept", "-email", "appleid20821@gmail.com", "-pass", "lenovoO0@@@", "-device", "Docker-Server"]
+    network_mode: bridge
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"
